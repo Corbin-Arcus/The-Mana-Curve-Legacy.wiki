@@ -10,11 +10,13 @@
 
 ## Decks
 * Logged in users can create a new decklist.
-* Logged in users can edit or delete decklists they have created.
+* Logged in users can rename or delete decklists they have created.
 * Logged in users can leave a comment on another users deck in order to share their options to improve the list.
 * Logged in users can leave an upvote on anothers deck if they feel like the deck is worthy and needs to be seen by other like minded brewers.
 
-## Collections
-* Logged in users can create a new collection to show all the cards for bookkeeping reasons 
-* Logged in users can edit or delete collections they have created.
+## Cards
+* Logged in users may search for any card in Magic the Gathering's history and get all the data on the card back.
+
+## Add Cards To Decks
+* Logged in users may use the card search function to add a card to a deck in order to represent their ideas to other deck builders.
 
