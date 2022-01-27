@@ -4,12 +4,12 @@
   * As a returning user I should be able to log into my existing account
  ## Decklist
   * As a logged in user I should be able to create a decklist in order to share my deckbuilding prowess with others
-  * As a logged in user I should be able to edit a decklist in order to better represent the idea I am going for
+  * As a logged in user I should be able to edit a decklist in order to better represent the naming idea I am going for
   * As a logged in user I should be able to delete a decklist if I feel it no longer represents what I want to display
   * As a logged in user I should be able to leave a comment on anothers decklist in order to give my opinion on how it may be improved
-  * As a logged in user I should be able to upvote a decklist if I feel like it should be viewed as reference by other brewers
+  * As a logged in user I should be able to upvote a decklist if I feel like it should be viewed as reference by other brewers 
+ ## Cards
+  * As a logged in user I should be able to use the card search function to search for any card that I choose.
 
- ## Collection
-  * As a logged in user I should be able to create a collection in order to know what cards I have in all my decks and in binders
-  * As a logged in user I should be able to edit my collection in order to better represent the cards I have or otherwise
-  * As a logged in user I should be able to delete my collections if it is no longer needed 
+ ## Adding Cards to Deck
+  * As a logged in user I should be able to use the card search function to add any card that I please to any deck that I own
