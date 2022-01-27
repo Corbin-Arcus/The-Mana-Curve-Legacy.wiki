@@ -21,9 +21,8 @@
 ## `deck_card`
 | Data field | Data type | Details |
 |---	|---	|---    |
-| id | int | not null, primary key |
-| card_id  | int | not null, foreign key |
-| deck_id  | int | not null, foreign key |
+| card_id  | int | not null, foreign key, primary key |
+| deck_id  | int | not null, foreign key, primary key |
 
 ## `decks`
 | Data field | Data type | Details |
@@ -32,8 +31,6 @@
 | user_id  | int | not null, foreign key |
 | deck_name | varchar | not null |
 | deck_format | varchar | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
 
 ## `Users`
 | Data field | Data type | Details |
@@ -42,8 +39,6 @@
 | user_name | varchar | not null |
 |  email | email  | not null |
 | password | varchar | not null |
-| created_at | timestamp | not null |
-| updated_at | timestamp | not null |
 
 
 
