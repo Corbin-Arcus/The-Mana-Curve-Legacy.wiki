@@ -1,1 +1,1 @@
-![Wireframes](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Cc67c1424d73b41878cd5a0d2ba6b5754/projects/MoSPtHTz6h/pages/6ed375bfc91f4ccda299fb569750be6d/image/6ed375bfc91f4ccda299fb569750be6d.png?1642545458326)
+![](https://cdn.discordapp.com/attachments/889944469359718421/936288971196076052/wireframe.png)
